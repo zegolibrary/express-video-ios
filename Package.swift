@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ZegoExpressEngine",
-            url: "https://artifact-node.zego.cloud/generic/swiftpm/public/express-video-ios/ZegoExpressEngine.xcframework.zip?version=3.25.0",
-            checksum: "6877217e53e6983bf07afec1cbaa342512c408ab8e1219ce3cb221eca5172086"
+            url: "https://artifact-node.zego.cloud/generic/swiftpm/public/express-video-ios/ZegoExpressEngine.xcframework.zip?version=3.25.2",
+            checksum: "085ff4a285e70db253b6f0ab9de9a38db1316f5d35b19cef163afb08eb8b9f57"
         )
     ]
 )
